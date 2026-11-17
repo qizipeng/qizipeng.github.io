@@ -19,7 +19,7 @@ Yongchang Wu, **<font color="#C00000">Zipeng Qi</font>**, Zhenwei Shi, Zhengxia 
 Remote Sensing Scenes</b></a> \\
  *Foundamental Research, 2026* \\
 **<font color="#C00000">Zipeng Qi</font>**, Zhengxia Zou, Zhenwei Shi \\
-[<a href="">PDF</a>]
+[<a href="https://arxiv.org/pdf/2611.20425">PDF</a>]
 </div>
 </div>
 
