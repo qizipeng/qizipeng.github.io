@@ -2,6 +2,8 @@ Zipeng Qi is currently a Senior Engineer at VIS, Baidu Inc. Prior to this, he ea
 
 His research interests lie primarily in video and image generation, as well as video and image editing. <span style="color:red"> He is currently looking for highly motivated interns to join ongoing research projects. If you're passionate about these topics, feel free to reach out!</span>. Email to qizipeng1107@gmail.com.
 
+If you previously emailed my Baidu address and did not receive a reply, please resend your message to [qizipeng1107@gmail.com](mailto:qizipeng1107@gmail.com).
+
 🤝 Academic collaborations are also welcome.
 
 ### Research Internship Topics (including but not limited to):
