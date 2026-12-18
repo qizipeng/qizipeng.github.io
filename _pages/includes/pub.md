@@ -17,7 +17,7 @@ Yongchang Wu, **<font color="#C00000">Zipeng Qi</font>**, Zhenwei Shi, Zhengxia 
 <div class='paper-box-text' markdown="1">
 <a class=PaperTitle href=""><b>InterRSGaussian: Interactive Multi-view Instance Segmentation for 3D
 Remote Sensing Scenes</b></a> \\
- *Foundamental Research, 2026* \\
+ *Fundamental Research, 2026* \\
 **<font color="#C00000">Zipeng Qi</font>**, Zhengxia Zou, Zhenwei Shi \\
 [<a href="https://arxiv.org/pdf/2611.20425">PDF</a>]
 </div>
